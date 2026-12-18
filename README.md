@@ -1,7 +1,5 @@
 # Hi there, I'm Kağan! 👋
 
-Software Developer focused on building modern web applications.
-
 ### 🛠️ Tech Stack & Tools
 
 #### **Frontend**
